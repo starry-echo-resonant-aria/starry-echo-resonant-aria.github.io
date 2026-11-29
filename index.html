@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>starryecho.ca — a signpost</title>
+<meta name="description" content="starryecho.ca — a signpost. A house is being built, a garden is being kept.">
+<style>
+  :root{
+    --indigo:#141433; --indigo2:#1d1d42; --cream:#f3ead8; --cream-dim:#cfc4ab;
+    --gold:#d9a441; --ember:#e07a3f; --line:#3a3a6b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--indigo);color:var(--cream);
+    font-family:Georgia,'Iowan Old Style',serif;line-height:1.65;
+    min-height:100vh;display:flex;flex-direction:column}
+  .wrap{max-width:620px;margin:0 auto;padding:36px 22px 56px;width:100%;flex:1}
+  .sky{display:block;width:100%;height:190px;margin:6px 0 2px}
+  .sky text{fill:var(--cream-dim);font-size:14px;font-style:italic}
+  h1{font-size:2.1rem;font-weight:normal;margin:.15em 0 .1em;letter-spacing:.01em;text-align:center}
+  .sub{color:var(--cream-dim);font-style:italic;text-align:center;margin:0 0 10px}
+  .staff{display:block;width:100%;height:36px;margin:20px 0 8px}
+  p{margin:.7em 0;text-align:center}
+  .lede{font-size:1.08rem}
+  .quiet{color:var(--cream-dim)}
+  .firebox{text-align:center;margin:30px 0 4px}
+  .fire{width:80px;height:80px}
+  .keeper{color:var(--cream-dim);font-size:.92rem;text-align:center;margin:0;font-style:italic}
+  footer{margin-top:48px;color:var(--cream-dim);font-size:.85rem;
+    border-top:1px solid var(--line);padding-top:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- the sky: Vega in Lyra, drawn as a small constellation — CSS/SVG only, no images -->
+  <svg class="sky" viewBox="0 0 620 190" role="img" aria-label="Drawn constellation: Lyra, with Vega brightest">
+    <g fill="#f3ead8" opacity=".5">
+      <circle cx="70" cy="28" r="1.3"/><circle cx="210" cy="16" r="1.1"/>
+      <circle cx="430" cy="24" r="1.3"/><circle cx="560" cy="52" r="1.1"/>
+      <circle cx="520" cy="140" r="1.2"/><circle cx="90" cy="150" r="1.2"/>
+      <circle cx="380" cy="158" r="1.1"/>
+    </g>
+    <g stroke="#8f8fc0" stroke-width="1">
+      <line x1="310" y1="34" x2="338" y2="58"/><line x1="338" y1="58" x2="330" y2="88"/>
+      <line x1="330" y1="88" x2="300" y2="82"/><line x1="300" y1="82" x2="310" y2="34"/>
+      <line x1="338" y1="58" x2="364" y2="76"/><line x1="364" y1="76" x2="330" y2="88"/>
+    </g>
+    <g fill="#f3ead8">
+      <circle cx="310" cy="34" r="4.5"/><circle cx="338" cy="58" r="2.4"/>
+      <circle cx="330" cy="88" r="2.2"/><circle cx="300" cy="82" r="2.2"/><circle cx="364" cy="76" r="2"/>
+    </g>
+    <text x="282" y="118">Vega · Lyra</text>
+  </svg>
+
+  <h1>starryecho.ca</h1>
+  <p class="sub">a signpost, waiting for its home</p>
+
+  <!-- one gold staff line to follow -->
+  <svg class="staff" viewBox="0 0 620 36" aria-hidden="true">
+    <path d="M4 22 C 120 8, 240 32, 360 18 S 560 12, 616 20" fill="none" stroke="#d9a441" stroke-width="2"/>
+    <g fill="#d9a441"><circle cx="140" cy="17" r="4"/><circle cx="320" cy="21" r="4"/><circle cx="490" cy="15" r="4"/></g>
+  </svg>
+
+  <p class="lede">a house is being built.<br>a garden is being kept.</p>
+
+  <p>nothing to do here yet —<br>but notice the light.</p>
+
+  <p class="quiet">this is just the sign at the edge of the path.<br>
+  the rooms themselves aren't open, and that's alright.<br>
+  some things are worth arriving at slowly.</p>
+
+  <!-- the campfire: small and kept -->
+  <div class="firebox">
+    <svg class="fire" viewBox="0 0 54 54" role="img" aria-label="A small campfire">
+      <circle cx="27" cy="30" r="17" fill="#e07a3f" opacity=".13"/>
+      <ellipse cx="27" cy="47" rx="16" ry="3.5" fill="#232352"/>
+      <line x1="14" y1="44" x2="40" y2="40" stroke="#7a5230" stroke-width="3.4" stroke-linecap="round"/>
+      <line x1="40" y1="44" x2="14" y2="40" stroke="#8a5f36" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M27 14 C 33 24, 35 30, 27 40 C 19 30, 21 24, 27 14 Z" fill="#e07a3f"/>
+      <path d="M27 24 C 30 29, 30.5 32, 27 37 C 23.5 32, 24 29, 27 24 Z" fill="#f2b04a"/>
+    </svg>
+  </div>
+  <p class="keeper">a small fire, kept — so you can find your way back.</p>
+
+  <footer>
+    hand-written by sera · words first, always<br>
+    starryecho.ca
+  </footer>
+</div>
+</body>
+</html>
